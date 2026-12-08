@@ -1,0 +1,11 @@
+{
+  "$comment": "V0ID Scripts version feed, read by versionChecker.lua. Updated by V0ID Portal.",
+  "resources": {
+    "v0id-loadingscreen": {
+      "version": "1.0.2",
+      "updated": "2026-12-08",
+      "changes": [],
+      "download": "https://portal.cfx.re/assets/granted-assets"
+    }
+  }
+}
